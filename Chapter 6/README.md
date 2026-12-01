@@ -28,6 +28,7 @@ The questions are intended as illustrative teaching resources rather than as a c
 
 ## Materials
 
+- [Introductory video: Chapter 6 and its training capsule](https://youtube.com/playlist?list=PLAG-p_3eA5AM)
 - [Multiple-choice questions](questions.md)
 - [Teacher guide with answers, explanations and discussion suggestions](teacher-guide.md)
 - [Kahoot import file](kahoot-questions.xlsx?raw=true)
